@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | My Online Library</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f3f3f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: center;
+    }
+
+    h2 {
+      color: blue;
+    }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: darkgreen;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 95%;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: lightgreen;
+    }
+
+    a {
+      color: darkblue;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .links {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="login-box">
+  <h2>Login</h2>
+
+  <label>Email</label>
+  <input type="email" id="email">
+
+  <label>Password</label>
+  <input type="password" id="password">
+
+  <a href="./index.html"><button onclick="loginStudent()">Login as Student</button></a>
+  <a href="./index.html"><button onclick="loginAdmin()">Login as Admin</button>
+
+  <div class="links">
+    <p><a href="forgetpassword.html">Forgot Password?</a></p>
+    <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+  </div>
+</div>
+
+<script>
+  function loginStudent() {
+    window.location.href = "student.html";
+  }
+
+  function loginAdmin() {
+    window.location.href = "admin.html";
+  }
+</script>
+
+</body>
+</html>

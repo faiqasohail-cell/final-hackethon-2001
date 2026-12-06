@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup | Campus portal</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f3f3f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .signup-box {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: center;
+    }
+    h2 {
+      color: rgb(52, 10, 204);
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: rgb(6, 116, 87);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 95%;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: lightgreen;
+    }
+    p {
+      font-size: 14px;
+    }
+    a {
+      color:rgb(14, 14, 208);
+      text-decoration: none;
+      font-weight: bold;
+    
+}
+  </style>
+</head>
+<body>
+  
+  <div class="signup-box">
+    <h2>Create Account</h2>
+    <form action="login.html">
+      <input type="text" placeholder="Full Name" required><br>
+      <input type="email" placeholder="Email" required><br>
+      <input type="password" placeholder="Password" required><br>
+      <button type="submit">Sign Up</button>
+    </form>
+    <a href="./index.html"><button onclick="loginStudent()">Login as Student</button></a>
+  <a href="./index.html"><button onclick="loginAdmin()">Login as Admin</button>
+
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </div>
+</body>
+</html>

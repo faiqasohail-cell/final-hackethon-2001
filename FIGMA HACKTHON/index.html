@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>      
+    <div class="wave-container">
+  <svg viewBox="0 0 1200 300" preserveAspectRatio="none">
+    <path class="wave wave1"
+      d="M0,160 C300,220 900,80 1200,160 L1200,300 L0,300 Z">
+    </path>
+    <path class="wave wave2"
+      d="M0,180 C300,240 900,100 1200,180 L1200,300 L0,300 Z">
+    </path>
+  </svg>
+    </div>
+
+</div>
+
+    <div class="main-container">
+
+        
+        <div class="top-section">
+            <div class="left-box">
+                <div class="main-container">
+</div>
+<h1>
+    <div class="header">
+        <img src="SMIT LOGO.png"alt="website logo"class="logo"></h1>
+              <center><h1>Campus Portal</h1>
+                <p>Manage reports, complaints <br>& events in one place.</p></center>
+            </div>
+
+            <div class="login-box">
+                <h2>Login</h2>
+
+                <label>Email</label>
+                <input type="email">
+
+                <label>Password</label>
+                <input type="password">
+
+                
+                <a href="./index.html"><button onclick="loginStudent()">Login as Student</button></a>
+  <a href="./index.html"><button onclick="loginAdmin()">Login as Admin</button>
+
+                <button class="login-btn">Log In</button>
+                <p><a href="forgetpassword.html">Forgot Password?</a></p>
+                <p>Don't have an account? <a href="signup.html">Sign up</a></p>
+            </div>
+
+        </div>
+
+
+        <!-- Events Section -->
+        <div class="events-section">
+
+            <h3>Submit Complaint</h3>
+
+            <div class="main-event">
+                <div class="event-overlay">
+                    <h2>Community Cleanup</h2>
+                    <p>Saturday, 22th June</p>
+                    <button>City Park</button>
+                </div>
+            </div>
+
+            <div class="event-grid">
+
+
+<!-- ================= DASHBOARD SECTION ================= -->
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h3>Dashboard</h3>
+        <ul>
+            <li>Dashboard</li>
+            <li>Lost & Found</li>
+            <li>Complaints</li>
+            <li>Volunteers</li>
+            <li>Notifications</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="dashboard-content">
+
+        <h2>Lost & Found Report</h2>
+
+        <!-- Stats Boxes -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <h4>Total Reports</h4>
+                <p>128</p>
+            </div>
+
+            <div class="stat-box">
+                <h4>Active Complaints</h4>
+                <p>5</p>
+            </div>
+
+            <div class="stat-box">
+                <h4>Items Matched</h4>
+                <p>12</p>
+            </div>
+
+            <div class="stat-box">
+                <h4>Events Registered</h4>
+                <p>8</p>
+            </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="activity-box">
+            <h3>Recent Activity</h3>
+
+            <div class="activity-item">
+                <span>Phone</span>
+                <span class="status pending">Pending</span>
+            </div>
+
+            <div class="activity-item">
+                <span>Backpack</span>
+                <span class="status resolved">Resolved</span>
+            </div>
+
+            <div class="activity-item">
+                <span>Wallet</span>
+                <span class="status matching">Matching</span>
+            </div>
+
+            <div class="action-buttons">
+                <button class="green-btn">Report Lost Item</button>
+                <button>Submit Complaint</button>
+                <button>Register for Event</button>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= COMPLAINT FORM ================= -->
+
+<div class="complaint-section">
+
+    <h2>Submit Complaint</h2>
+
+    <div class="complaint-form">
+
+        <label>Complaint Title</label>
+        <input type="text">
+
+        <label>Category</label>
+        <select>
+            <option>Backpacks</option>
+            <option>Electronics</option>
+            <option>Other</option>
+        </select>
+
+        <label>Description</label>
+        <textarea rows="4"></textarea>
+
+        <label>Location</label>
+        <input type="text">
+
+        <div class="urgency">
+            <label>Urgency:</label>
+            <input type="radio" name="urgency"> Low
+            <input type="radio" name="urgency"> Medium
+            <input type="radio" name="urgency"> High
+        </div>
+
+        <button class="submit-btn">Submit Complaint</button>
+
+    </div>
+
+</div>
+
+<!-- ================= MY COMPLAINTS TABLE ================= -->
+
+<div class="table-section">
+
+    <h2>My Complaints</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Complaint</th>
+            <th>Location</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>503</td>
+            <td>Wi-Fi Not Working</td>
+            <td>Dr Neast</td>
+            <td><span class="status pending">Pending</span></td>
+        </tr>
+
+        <tr>
+            <td>504</td>
+            <td>Leaky Pipe</td>
+            <td>City Park</td>
+            <td><span class="status resolved">Resolved</span></td>
+        </tr>
+
+    </table>
+
+</div>
+
+<!-- Lost & Found Form -->
+<div class="card form-section">
+    <h2>Lost & Found Report</h2>
+    <h3 class="sub-title">Report Lost Item</h3>
+
+    <div class="form-group">
+        <label>Item Name</label>
+        <input type="text">
+    </div>
+
+    <div class="form-group row">
+        <div class="half">
+            <label>Category</label>
+            <select>
+                <option>Network</option>
+            </select>
+        </div>
+
+        <div class="half">
+            <label>Status</label>
+            <select>
+                <option>Electronics</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label>Description</label>
+        <textarea></textarea>
+    </div>
+
+    <div class="form-group">
+        <label>Location</label>
+        <select>
+            <option>Select Location</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Urgency</label>
+        <div class="urgency">
+            <span><div class="dot low"></div>Low</span>
+            <span><div class="dot medium"></div>Medium</span>
+            <span><div class="dot high"></div>High</span>
+        </div>
+    </div>
+
+    <button>Submit Complaint</button>
+</div>
+
+<!-- Dashboard -->
+<div class="dashboard">
+    <div class="card">
+        <h2>Admin Dashboard</h2>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h3>Total Users</h3>
+                <p>540</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Open Complaints</h3>
+                <p>12</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Lost Items Pending</h3>
+                <p>6</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Active Volunteers</h3>
+                <p>24</p>
+            </div>
+        </div>
+
+        <h3>Complaints Management</h3>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>S06</td>
+                <td>Data Missing</td>
+                <td>Complaints</td>
+                <td><span class="status green">Resolved</span></td>
+            </tr>
+
+            <tr>
+                <td>S02</td>
+                <td>Mug Missing</td>
+                <td>Donation</td>
+                <td><span class="status yellow">Pending</span></td>
+            </tr>
+
+            <tr>
+                <td>S05</td>
+                <td>Wallet Found</td>
+                <td>Parking</td>
+                <td><span class="status blue">Searching</span></td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<!-- Notifications -->
+<div class="card notifications">
+    <h3>Notifications</h3>
+
+    <div class="notification-item">
+        Complaint Marked as Resolved
+        <span>43m ago</span>
+    </div>
+
+    <div class="notification-item">
+        Laptop Found: Matches with Your Report!
+        <span>43m ago</span>
+    </div>
+
+    <div class="notification-item">
+        Reminder: Event Tomorrow
+        <span>41m ago</span>
+    </div>
+
+    <div class="notification-item">
+        Staff Request
+        <span>30m ago</span>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
